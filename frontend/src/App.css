@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #060d1f;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 0% 80%, rgba(0, 200, 200, 0.25) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 5% 90%, rgba(0, 180, 180, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse 30% 30% at 90% 10%, rgba(120, 0, 200, 0.10) 0%, transparent 50%);
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  color: white;
+}
